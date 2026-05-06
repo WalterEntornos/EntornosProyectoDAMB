@@ -3,6 +3,8 @@ package es.ejemplo.clasecontribuyente;
 public class Contribuyente {
     private final double ingreso;
     private final int hijos;
+    int Nombre;
+    String Hola;
 
     public Contribuyente(double ingreso, int hijos) {
         this.ingreso = ingreso;
